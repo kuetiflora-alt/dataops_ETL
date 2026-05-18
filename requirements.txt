@@ -1,0 +1,10 @@
+# Processus ETL
+pandas==2.2.2
+psycopg2-binary==2.9.9
+SQLAlchemy==2.0.30
+
+# Librairies des tests
+pytest==8.2.0
+pytest-cov==5.0.0
+
+flake8==7.0.0
